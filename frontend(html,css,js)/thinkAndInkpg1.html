@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="author" content="hale" >
+        <link href=" thinkAndInk.css" rel="stylesheet">
+         <script src="thinkandink1.js" defer></script> 
+    </head>
+    <body>
+        <div class="parent">
+        <p id="pagetitle">Welcome to Think and Ink</p>
+        <div class="division division1 ">
+            <div class="box box1">
+                <div class="boxname boxname1">1. PLAYERS</div>
+                <label id="noOfplayerlbl" for="np">How many?</label>
+                <input id="np"  type="number" name="noOfplayer" value="2">
+                <input class="nameInput" type="text" name="playername" placeholder="enter player 1's name">
+                <input class="nameInput" type="text" name="playername" placeholder="enter player 2's name">
+
+            </div>
+            <div class="box box2">
+             <div class="boxname boxname2">2. WORD SOURCE</div> 
+            <div class="inputchbox ">
+             <input class="wordSourceChBox" id="wordSourceChBox1" name="wordSourceChBox"  type="checkbox" value="built-in">
+             <label class="wordSourcelbl" id="wordSourcelbl1" for="wordSourceChBox1" >Built-in-words (default)</label>
+            </div>
+            <div  class="inputchbox ">
+             <input class="wordSourceChBox" id="wordSourceChBox2" name="wordSourceChBox"  type="checkbox" value="custom">  
+             <label class="wordSourcelbl" id="wordSourcelbl2" for="wordSourceChBox2">custom words</label>
+             </div>
+             <button id="addcwbtn">Add Custom Words</button>
+          
+            </div>
+            <div class="box box3">
+                <div class="boxname boxname3">3. DIFFICULTY</div> 
+                <div class+="inputradio">
+                 <input class="difficultyRadio" id="difficultyRadio1" name="difficulty"  type="radio" value="easy">
+                 <label class="difficultylbl" id="difficultylbl1" for="difficultyRadio1" >Easy</label>    
+              </div>
+              <div class+="inputradio">
+                 <input class="difficultyRadio" id="difficultyRadio2" name="difficulty"  type="radio" value="intermidiate">
+                 <label class="difficultylbl" id="difficultylbl2" for="difficultyRadio2" >Intermidiate</label>    
+              </div>
+              <div class+="inputradio">
+                 <input class="difficultyRadio" id="difficultyRadio3" name="difficulty"  type="radio" value="hard">
+                 <label class="difficultylbl" id="difficultylbl3" for="difficultyRadio3" >Hard</label>    
+              </div>
+            </div>
+        </div>
+        <div class="division division2 ">
+          <button class="btn qbtn">QUIT</button>
+          <button class="btn sgbtn">START GAME</button>
+        </div>
+        </div>
+      
+    </body>
+</html>

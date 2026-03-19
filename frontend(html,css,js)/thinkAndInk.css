@@ -1,0 +1,118 @@
+*{
+    box-sizing: border-box;
+
+}
+html,body{
+    width: 100%;
+    height: 100%;   
+}
+.parent{
+    display: flex;
+    flex-direction: column;
+    flex-wrap: nowrap;
+    gap: 20px;
+    align-items: center;
+    justify-content:flex-start;
+    width: 100%;
+    height: 100%;
+    background-color: rgb(240, 237, 247);
+
+}
+.boxname{
+    margin-bottom: 5px;
+}
+#pagetitle{
+    font-size: 50px;
+    color:rgba(96, 18, 141, 0.856) ;
+    text-shadow: 2px 1.5px 0px rgb(199, 187, 187);
+    margin:35px 0 0 0;
+    padding: 0;
+    transition: transform 50ms ease;
+}
+#pagetitle:hover{
+    transform: scale(1.09);
+}
+
+button{
+    transition: transform 50ms ease,box-shadow 50ms ease;
+    border-radius:10% ;
+
+}
+button:hover{
+    transform: scale(1.03);
+    box-shadow:0 0 10px 4px rgba(217, 6, 224, 0.171) ;
+}
+.box{
+    background-color: white;
+    height:230px ;
+    width: 270px;
+    display: flex;
+    flex-direction: column;
+    flex-wrap: nowrap;
+    gap: 15px;
+    align-items:flex-start;
+    justify-content:flex-start;
+    padding: 15px;
+    border-radius: 10%;
+    transition: transform 50ms ease,box-shadow 50ms ease;
+
+}
+
+.box:hover{
+    transform: scale(1.03);
+    box-shadow:0 0 3px 1px rgba(217, 6, 224, 0.171) ;
+}
+.boxname{
+    font-weight: 500;
+    font-size: large;
+}
+.nameInput{
+    height: 37px;
+    width: 100%;
+}
+.box1{
+    height: fit-content;
+    min-height:230px ;
+}
+
+.division1{
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    align-items: center;
+    justify-content: center;
+
+}
+.division2{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    align-items: center;
+    justify-content: center;
+
+
+}
+button{
+
+}
+#addcwbtn{
+    width: 180px;
+    height: 40px;
+    font-size: 15px;
+    font-weight: 650;
+    background-color: rgb(219, 184, 235);
+}
+.qbtn{
+    width: 50px; 
+    height:30px ;
+    color: rgba(243, 64, 64, 0.918);
+    background-color: transparent;
+    border: 2px solid rgba(243, 64, 64, 0.918);
+    
+}
+.sgbtn{
+    width: 180px; 
+    height:45px ;
+    background-color: rgb(108, 29, 153);
+    color: rgba(255, 255, 255, 0.781);
+}

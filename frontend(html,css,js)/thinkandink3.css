@@ -1,0 +1,99 @@
+*
+{
+    box-sizing:  border-box;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+    padding: 0 0 0 0;
+    margin: 0 0 0 0;
+}
+.parent{
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    height: 100%;
+    /*this needs padding*/
+   
+}
+.container1{
+    display: flex;
+    justify-content: center ;
+    align-items: center;
+    gap: 10px;
+    align-self: center;
+    margin-bottom: 18px;
+}
+#title{
+    font-size: 28px;
+    margin: 20px 0 10px 0;
+    color: rgb(108, 53, 145);
+}
+.txtinput{
+    width: 250px;
+}
+select{
+    width: 125px ;
+    height: 25px;
+}
+.addbtn{
+    width: 65px;
+    height: 35px;
+    font-size: larger;
+    background-color: rgb(80, 10, 126);
+    color:rgba(240, 234, 232, 0.726);
+}
+table{
+    gap:100px;
+}
+.container2{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 100%;
+}
+.finishbtn{
+    width:80px;
+    height: 35px;
+    background-color: rgb(228, 205, 222) ;
+    font-size: small;
+}
+.container21{
+    background-color: rgba(179, 104, 209, 0.123);
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    width: 100%; 
+    align-self: center;
+
+}
+.grid4,.row,.row1{
+    text-align: center;
+    background-color: rgb(255, 255, 255);
+    font-size: xx-large;
+}
+.grid4,.row{
+    height: 40px;
+    margin-bottom: 20px;
+}
+.row1{
+color: rgb(102, 7, 165);
+text-shadow: 2px 2px  0 rgba(102, 97, 97, 0.493);
+font-size: 40px;
+background: linear-gradient(
+    180deg,
+    rgba(104, 99, 99, 0.11),rgba(163, 154, 154, 0.534),rgba(105, 96, 96, 0.24)
+   );
+border-right: 0.5px solid rgba(54, 51, 51, 0.11);
+}
+option{
+    font-size: large;
+
+}
+select{
+   font-size: medium;
+   background: linear-gradient(
+    180deg,
+    rgba(104, 99, 99, 0.11),rgba(163, 154, 154, 0.534),rgba(105, 96, 96, 0.24)
+   );
+   
+}

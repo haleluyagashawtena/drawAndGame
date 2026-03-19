@@ -1,0 +1,193 @@
+*{
+    box-sizing: border-box;
+   
+    
+}
+html,body{
+    width: 100%;
+    height: 100%;
+    padding:0 0 0 0;
+    margin: 0 0 0 0;
+}
+
+.parent{
+    display: flex;
+    flex-direction: column;
+    
+    width: 100%;
+    height: 100%;
+    background-color: rgb(241, 238, 245); 
+   
+   
+}
+.txt0{
+    text-align: center;
+    font-size: 23px;
+    font-weight: 500;
+    margin-bottom: 4px;
+}
+.container1{
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+  
+
+}
+.txt1{
+    margin-right: auto;
+    font-size: large;
+}
+.txt2{
+    background-color: rgb(250, 250, 250);
+    border:2px solid black;
+    height: 35px;
+    width: 135px;
+    text-align: center;
+    padding: 3px;
+    font-size: large;
+
+}
+/*--------------------------------------------------------------------------*/
+
+.container2{
+    display: flex;
+    flex-direction: row;
+    gap:20px;
+    
+    
+}
+.container21{
+    display: flex;
+    flex-direction: column;
+    gap:10px;
+    margin-left: 15px;
+   
+}
+ .box1,canvas,.txt2{
+    border: 1px solid rgb(102, 101, 101);
+    
+ }   
+.box1{
+    display: flex;
+    flex-direction: column;
+    width: 225px;
+    padding: 5px;
+    gap: 5px;
+    background-color: white;
+    
+}    
+.txt3,.txt4,.txt5{
+ 
+  padding:3px 10px; 
+}
+.txt3,.txt4,.box2{
+    background-color: rgb(228, 205, 222) ;
+
+}
+.txt3{
+    font-size: 22px;
+    text-align: center;
+    font-weight: 200;
+    border-bottom: 0.8px solid rgb(156, 151, 151);
+}
+
+.txt4,.txt5{
+     border-radius: 20%;
+     font-size: 20px;
+     margin: 2px;
+     height: 30px;
+     width: 95%;
+
+}
+.box2{
+ border: 1px solid rgb(102, 101, 101);   
+
+ padding: 8px;
+ display: flex;
+ flex-direction: column;
+ gap: 5px;
+}
+.container22{
+    display: flex;
+    flex-direction: column;
+    gap:10px;
+    margin-right: 15px;
+    align-items: center;
+   flex-grow: 1;
+}
+.box3{
+    width: 100%;
+    display: flex;
+    background-color: rgb(133, 88, 125) ;
+    gap: 5px;
+    align-items: center;
+    justify-content: center;
+    padding: 5px;
+    border-radius: 2%;
+}
+.sbox{
+    padding: 5px;
+    border-radius: 20%;
+    width: 60px;
+}
+
+.circle{
+    width:15px;
+    height: 30px;
+    border-radius: 50%;
+    border: 2px solid white;
+
+}
+.circle1{
+    background-color: black;
+}
+.circle2{
+    background-color:brown;
+}
+.circle3{
+    background-color:red;
+}
+.circle4{
+    background-color:orange;
+}
+.circle5{
+    background-color:yellow;
+}
+
+.circle6{
+    background-color:green;
+}
+.circle7{
+    background-color:rgb(112, 112, 180);
+}
+.circle8{
+    background-color:blue;
+}
+.circle9{
+    background-color:rgb(83, 2, 83);
+}
+.circle10{
+    background-color:pink;
+}
+#slider{
+    height: 6px;
+    
+}
+#brushlbl{
+    color: white;
+}
+canvas{
+    width: 670px;
+    height: 400px;
+    
+    background-color: white;
+}
+.input{
+    width: 350px;
+}
+#submitbtn{
+    background-color: rgb(80, 10, 126);
+    color:rgb(202, 194, 194);
+    font-size: medium;
+
+}

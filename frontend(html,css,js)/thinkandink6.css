@@ -1,0 +1,85 @@
+*{
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+html,body{
+    width: 100%;
+    height: 100%;
+    margin: 0 0 0 0;
+    padding: 0 0 0 0;
+}
+.parent{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    align-items: center;
+}
+.txt1,.txt2,.txt3{
+    text-align: center;
+}
+.txt1{
+    font-size: xxx-large;
+    margin: 30px 0 25px 0;
+    font-weight: 540;
+}
+.txt2{
+    font-size: small;
+    margin-bottom: 30px;
+}.txt3{
+    font-size: smaller;
+    margin-bottom:25px ;
+}
+.container2{
+    display: flex;
+    gap:25px;
+    margin-bottom: 40px;
+
+
+}
+.container21,.container22{
+    width: 260px;
+    height: 120px;
+}
+.container21{
+    background: linear-gradient(
+        180deg,
+        rgba(205, 122, 212, 0.651),
+        rgb(173, 101, 179)
+
+    );
+    border: 6px solid rgb(241, 241, 36);
+}
+.container22{
+     background: linear-gradient(
+        180deg,
+          rgba(40, 110, 168, 0.795),
+          rgba(33, 96, 148, 0.918),
+          rgba(11, 54, 88, 0.952)
+    );
+     border: 6px solid rgb(21, 85, 114);
+}
+#playbtn{
+    margin-right: 20px;
+      background: linear-gradient(
+        180deg,
+           rgba(205, 122, 212, 0.651),
+          rgb(173, 101, 179)
+    );
+    width: 130px;
+    height: 30px;
+    border: 4px solid  rgb(115, 50, 119);
+    font-size: x-small;
+}
+#quitbtn{
+     background: linear-gradient(
+        180deg,
+          rgb(209, 243, 243),
+          rgba(157, 255, 250, 0.918)
+    );
+    width: 110px;
+    height: 36px;
+    border: 3px solid  rgb(22, 168, 161);
+}
+
